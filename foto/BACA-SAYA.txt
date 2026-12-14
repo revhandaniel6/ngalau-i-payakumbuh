@@ -1,0 +1,3 @@
+Taruh foto ASLI venue (izin dari pemilik) di folder ini dengan nama persis:
+hero.jpg, pelaminan.jpg, aisle.jpg, taman.jpg, pendopo.jpg, acara-siang.jpg, acara-malam.jpg
+Lebar 1600px, ukuran di bawah 400 KB per foto supaya cepat dibuka di HP.

@@ -1,0 +1,102 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ngalau i Payakumbuh — Venue Wedding & Acara</title><meta name="description" content="Tempat acara semi-outdoor dan garden concept di Balai Panjang, Payakumbuh Selatan.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--g:#2F5D3A;--gd:#1E3D27;--cr:#F7F3EA;--au:#C9A227;--mr:#7A1F2B;--tx:#6B5D4F}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--cr);color:var(--tx);font:16px/1.65 'Plus Jakarta Sans',system-ui,sans-serif}
+h1,h2,h3,.brand,summary,.score{font-family:'Cormorant Garamond',Georgia,serif;color:var(--gd);line-height:1.15}
+h1{font-size:clamp(2.3rem,7vw,4.3rem);margin:.3em 0}h2{font-size:clamp(2rem,5vw,2.8rem);margin:.2em 0}h3{font-size:1.45rem;margin:0 0 .3em}
+a{color:inherit}
+.top{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:10px;padding:10px 16px;background:var(--gd);border-bottom:2px solid var(--au)}
+.brand{color:var(--cr);font-size:1.25rem;font-weight:700;text-decoration:none;margin-right:auto}.brand em{color:var(--au)}
+nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--gd);padding:8px 16px 16px}nav.open{display:grid}
+nav a{color:var(--cr);text-decoration:none;padding:9px 0}
+#burger{background:none;border:0;color:var(--cr);font-size:1.6rem;cursor:pointer}
+.btn{display:inline-block;background:var(--au);color:var(--gd);border:2px solid var(--au);border-radius:99px;padding:11px 22px;font:700 .95rem 'Plus Jakarta Sans',sans-serif;text-decoration:none;text-align:center;cursor:pointer}
+.btn.sm{padding:6px 14px;font-size:.82rem}.btn.line{background:transparent;color:var(--cr)}.btn.line.dark{color:var(--gd)}
+:focus-visible{outline:3px solid var(--mr);outline-offset:2px}
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;background:linear-gradient(160deg,#2F5D3A,#1E3D27);overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 5%,rgba(15,32,20,.88) 75%)}
+.hero-ph{position:absolute;top:28px;left:16px;right:16px;border:1px dashed var(--au);color:var(--cr);padding:14px;text-align:center;font-size:.85rem}
+.hero-in{position:relative;z-index:1;width:100%;max-width:820px;margin:auto;padding:120px 20px 56px;text-align:center;color:var(--cr)}
+.hero h1{color:var(--cr)}.hero .gonjong{margin:auto}
+.badge{display:inline-block;border:1px solid var(--au);border-radius:99px;padding:5px 16px}.badge span{color:var(--au)}
+.row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+section{padding:64px max(20px,calc((100% - 1040px)/2))}.hero{padding:0}.alt{background:#efe8d8}
+.sh{text-align:center;margin-bottom:32px}.sh p{margin:0}
+.gonjong{display:block;width:150px;height:26px;margin:0 auto;fill:none;stroke:var(--au);stroke-width:2.5;stroke-linecap:round}
+.grid{display:grid;gap:16px}
+.card{background:#fffdf8;border-top:3px solid var(--au);border-radius:4px 4px 18px 18px;padding:22px;box-shadow:0 8px 24px rgba(30,61,39,.08)}.card p{margin:0}
+.lead{max-width:660px;margin:0 auto 20px;text-align:center;font-size:1.1rem}.c{text-align:center}h3.c{margin-top:32px}
+.fas{list-style:none;padding:0;display:grid;gap:10px}
+.fas li{background:var(--cr);border-left:4px solid var(--g);padding:12px 16px;color:var(--gd);font-weight:600}.wait li{border-left-color:var(--mr)}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.shot{position:relative;margin:0;aspect-ratio:4/5;background:var(--g);border-radius:90px 90px 8px 8px;overflow:hidden}.shot.big{grid-column:1/-1;aspect-ratio:4/3;border-radius:120px 120px 8px 8px}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.empty{height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:var(--cr);padding:12px}.empty b{font:700 1.3rem 'Cormorant Garamond',serif}.empty span{font-size:.72rem;opacity:.8}
+.pkg{display:flex;flex-direction:column;gap:14px;text-align:center}.price{font-size:1.5rem}
+.score{font-size:5rem;text-align:center;margin:0}.score span{display:block;color:var(--au);font-size:1.8rem}.score small{display:block;font-size:1.1rem}
+.loc{text-align:center}address{font-style:normal;font-size:1.15rem;color:var(--gd)}
+.faq{max-width:720px;margin:auto}details{border-bottom:1px solid var(--au);padding:14px 0}summary{cursor:pointer;font-size:1.3rem;font-weight:700}
+form{display:grid;gap:14px;max-width:720px;margin:auto}label{display:grid;gap:4px;font-weight:600;color:var(--gd);font-size:.92rem}
+input,select,textarea{width:100%;min-width:0;font:16px 'Plus Jakarta Sans',sans-serif;padding:11px 12px;border:1px solid #bfb39a;border-radius:8px;background:#fffdf8;color:var(--gd)}
+.ph{background:#fff;color:var(--mr);border:1px dashed var(--mr);border-radius:4px;padding:0 6px;font:600 .85em 'Plus Jakarta Sans',sans-serif}
+footer{background:var(--gd);color:var(--cr);text-align:center;padding:48px 20px 96px}footer h2{color:var(--au)}
+.float{position:fixed;right:16px;bottom:16px;z-index:9;background:var(--g);color:#fff;border:2px solid var(--au);border-radius:99px;padding:12px 20px;font-weight:700;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+@media(min-width:640px){.three,.five,.fas{grid-template-columns:1fr 1fr}form{grid-template-columns:1fr 1fr}.full{grid-column:1/-1}.gal{grid-template-columns:repeat(4,1fr)}.shot.big{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}}
+@media(min-width:960px){nav{display:flex;position:static;gap:22px;padding:0;margin-right:10px}#burger,.float{display:none}.three{grid-template-columns:repeat(3,1fr)}.five{grid-template-columns:repeat(5,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="top"><a class="brand" href="#beranda">Ngalau i <em>Payakumbuh</em></a>
+<nav id="menu"><a href="#tentang">Tentang</a><a href="#acara">Acara</a><a href="#fasilitas">Fasilitas</a><a href="#galeri">Galeri</a><a href="#lokasi">Lokasi</a><a href="#faq">FAQ</a></nav><a class="btn sm" href="#cek">Cek Tanggal</a>
+<button id="burger" aria-label="Buka menu" aria-expanded="false" aria-controls="menu">☰</button></header>
+<main>
+<section class="hero" id="beranda"><div class="hero-ph">Pasang foto asli acara wedding (pelaminan, draperi, taman)<br>di foto/hero.jpg</div><img src="foto/hero.jpg" alt="Acara wedding di Ngalau i Payakumbuh" onerror="this.remove()">
+<div class="hero-in"><svg class="gonjong" viewBox="0 0 240 40" aria-hidden="true"><path d="M2 6C30 34 58 34 76 14C90 32 104 30 120 4C136 30 150 32 164 14C182 34 210 34 238 6M50 38H190"/></svg><h1>Rayakan Hari Bahagiamu di Taman Terbuka Payakumbuh</h1>
+<p>Venue wedding dan acara keluarga berkonsep semi-outdoor &amp; garden di Balai Panjang, Payakumbuh Selatan.</p>
+<p class="badge"><span aria-hidden="true">★</span> 4,9 dari 35 ulasan Google</p>
+<div class="row"><a class="btn" href="#cek">Cek Ketersediaan Tanggal</a><a class="btn line" href="#galeri">Lihat Galeri</a></div></div></section>
+<section><header class="sh"><svg class="gonjong" viewBox="0 0 240 40" aria-hidden="true"><path d="M2 6C30 34 58 34 76 14C90 32 104 30 120 4C136 30 150 32 164 14C182 34 210 34 238 6M50 38H190"/></svg><h2>Kenapa Ngalau i</h2></header><div class="grid five"><article class="card"><h3>Area luas semi-outdoor</h3><p>Ruang terbuka yang lega untuk tamu dan keluarga besar.</p></article><article class="card"><h3>Sejuk dan asri</h3><p>Taman dan tanaman rambat membuat suasana terasa segar.</p></article><article class="card"><h3>Parkiran luas</h3><p>Memudahkan tamu yang datang berkendara.</p></article><article class="card"><h3>Banyak spot foto</h3><p>Untuk prewedding, pascawedding, maupun foto keluarga.</p></article><article class="card"><h3>Wedding & acara keluarga</h3><p>Dari resepsi sampai kumpul keluarga.</p></article></div></section>
+<section id="tentang" class="alt"><header class="sh"><svg class="gonjong" viewBox="0 0 240 40" aria-hidden="true"><path d="M2 6C30 34 58 34 76 14C90 32 104 30 120 4C136 30 150 32 164 14C182 34 210 34 238 6M50 38H190"/></svg><h2>Taman untuk momen keluarga</h2></header>
+<p class="lead">Ngalau i Payakumbuh adalah tempat acara berkonsep garden di Balai Panjang, Kecamatan Payakumbuh Selatan. Ruang semi-terbuka, taman, dan tanaman rambat menyatu menjadi latar yang sejuk untuk baralek maupun kumpul keluarga. Buka setiap hari pukul 08.00–21.00 WIB.</p></section>
+<section id="acara"><header class="sh"><svg class="gonjong" viewBox="0 0 240 40" aria-hidden="true"><path d="M2 6C30 34 58 34 76 14C90 32 104 30 120 4C136 30 150 32 164 14C182 34 210 34 238 6M50 38H190"/></svg><h2>Acara di Ngalau i</h2></header><div class="grid three"><article class="card"><h3>Wedding / Resepsi</h3><p>Rayakan akad dan baralek di suasana taman.</p></article><article class="card"><h3>Aqiqah</h3><p>Syukuran kelahiran si kecil bersama keluarga.</p></article><article class="card"><h3>Pengajian</h3><p>Majelis yang tenang di ruang semi-terbuka.</p></article><article class="card"><h3>Meeting</h3><p>Pertemuan kantor atau komunitas di luar rutinitas.</p></article><article class="card"><h3>Wisuda / Perpisahan</h3><p>Momen kelulusan dengan latar hijau.</p></article><article class="card"><h3>Ulang Tahun Anak</h3><p>Perayaan ceria di area yang lapang.</p></article></div></section>
+<section id="fasilitas" class="alt"><header class="sh"><svg class="gonjong" viewBox="0 0 240 40" aria-hidden="true"><path d="M2 6C30 34 58 34 76 14C90 32 104 30 120 4C136 30 150 32 164 14C182 34 210 34 238 6M50 38H190"/></svg><h2>Fasilitas</h2></header><ul class="fas"><li>Area acara semi-outdoor luas</li><li>Parkiran luas</li><li>Musholla</li><li>Toilet</li><li>Kamar rias</li><li>Kamar istirahat pengantin</li><li>Spot foto prewedding</li></ul>
+<h3 class="c">Menunggu konfirmasi</h3><ul class="fas wait"><li>Sound system <mark class="ph">[konfirmasi pemilik]</mark></li><li>Catering <mark class="ph">[konfirmasi pemilik]</mark></li><li>Dekorasi <mark class="ph">[konfirmasi pemilik]</mark></li><li>Genset <mark class="ph">[konfirmasi pemilik]</mark></li><li>Kapasitas tamu <mark class="ph">[konfirmasi pemilik]</mark></li></ul></section>
+<section id="galeri"><header class="sh"><svg class="gonjong" viewBox="0 0 240 40" aria-hidden="true"><path d="M2 6C30 34 58 34 76 14C90 32 104 30 120 4C136 30 150 32 164 14C182 34 210 34 238 6M50 38H190"/></svg><h2>Galeri</h2><p>Sudut-sudut venue, siang dan malam.</p></header><div class="gal"><figure class="shot big"><div class="empty"><b>Pelaminan</b><span>Foto asli belum dipasang<br>foto/pelaminan.jpg</span></div><img src="foto/pelaminan.jpg" alt="Pelaminan di Ngalau i Payakumbuh" loading="lazy" onerror="this.remove()"></figure><figure class="shot "><div class="empty"><b>Aisle</b><span>Foto asli belum dipasang<br>foto/aisle.jpg</span></div><img src="foto/aisle.jpg" alt="Aisle di Ngalau i Payakumbuh" loading="lazy" onerror="this.remove()"></figure><figure class="shot "><div class="empty"><b>Taman & rambatan</b><span>Foto asli belum dipasang<br>foto/taman.jpg</span></div><img src="foto/taman.jpg" alt="Taman & rambatan di Ngalau i Payakumbuh" loading="lazy" onerror="this.remove()"></figure><figure class="shot "><div class="empty"><b>Pendopo</b><span>Foto asli belum dipasang<br>foto/pendopo.jpg</span></div><img src="foto/pendopo.jpg" alt="Pendopo di Ngalau i Payakumbuh" loading="lazy" onerror="this.remove()"></figure><figure class="shot "><div class="empty"><b>Acara siang</b><span>Foto asli belum dipasang<br>foto/acara-siang.jpg</span></div><img src="foto/acara-siang.jpg" alt="Acara siang di Ngalau i Payakumbuh" loading="lazy" onerror="this.remove()"></figure><figure class="shot big"><div class="empty"><b>Acara malam</b><span>Foto asli belum dipasang<br>foto/acara-malam.jpg</span></div><img src="foto/acara-malam.jpg" alt="Acara malam di Ngalau i Payakumbuh" loading="lazy" onerror="this.remove()"></figure></div></section>
+<section id="paket" class="alt"><header class="sh"><svg class="gonjong" viewBox="0 0 240 40" aria-hidden="true"><path d="M2 6C30 34 58 34 76 14C90 32 104 30 120 4C136 30 150 32 164 14C182 34 210 34 238 6M50 38H190"/></svg><h2>Paket & Harga</h2></header><div class="grid three"><article class="card pkg"><h3>Paket <mark class="ph">[nama paket 1]</mark></h3><p class="price"><mark class="ph">Rp [harga]</mark></p><p><mark class="ph">[isi paket]</mark></p><a class="btn" href="#cek">Tanyakan Paket</a></article><article class="card pkg"><h3>Paket <mark class="ph">[nama paket 2]</mark></h3><p class="price"><mark class="ph">Rp [harga]</mark></p><p><mark class="ph">[isi paket]</mark></p><a class="btn" href="#cek">Tanyakan Paket</a></article><article class="card pkg"><h3>Paket <mark class="ph">[nama paket 3]</mark></h3><p class="price"><mark class="ph">Rp [harga]</mark></p><p><mark class="ph">[isi paket]</mark></p><a class="btn" href="#cek">Tanyakan Paket</a></article></div></section>
+<section id="ulasan"><header class="sh"><svg class="gonjong" viewBox="0 0 240 40" aria-hidden="true"><path d="M2 6C30 34 58 34 76 14C90 32 104 30 120 4C136 30 150 32 164 14C182 34 210 34 238 6M50 38H190"/></svg><h2>Ulasan Pengunjung</h2></header><p class="score">4,9<span>★★★★★</span><small>dari 35 ulasan Google</small></p>
+<p class="lead">Rangkuman pujian pengunjung: tempatnya <b>luas</b>, suasananya <b>sejuk</b>, <b>parkirannya luas</b>, dan <b>bersih</b>.</p>
+<p class="c"><a class="btn line dark" href="https://www.google.com/maps/search/?api=1&query=Ngalau+i+Payakumbuh&query_place_id=ChIJ0TgRg8dL1S8RFsm3c6t4VFY" target="_blank" rel="noopener">Baca ulasan di Google Maps</a></p></section>
+<section id="lokasi" class="alt"><header class="sh"><svg class="gonjong" viewBox="0 0 240 40" aria-hidden="true"><path d="M2 6C30 34 58 34 76 14C90 32 104 30 120 4C136 30 150 32 164 14C182 34 210 34 238 6M50 38H190"/></svg><h2>Lokasi</h2></header><div class="loc"><address>Balai Panjang, Kec. Payakumbuh Selatan,<br>Kota Payakumbuh, Sumatera Barat 26225</address>
+<p><b>Buka setiap hari</b><br>08.00–21.00 WIB</p><p>Ketentuan acara malam: <mark class="ph">[konfirmasi pemilik]</mark></p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Ngalau+i+Payakumbuh&query_place_id=ChIJ0TgRg8dL1S8RFsm3c6t4VFY" target="_blank" rel="noopener">Buka di Google Maps</a></div></section>
+<section id="faq"><header class="sh"><svg class="gonjong" viewBox="0 0 240 40" aria-hidden="true"><path d="M2 6C30 34 58 34 76 14C90 32 104 30 120 4C136 30 150 32 164 14C182 34 210 34 238 6M50 38H190"/></svg><h2>Pertanyaan Umum</h2></header><div class="faq"><details><summary>Berapa kapasitas tamunya?</summary><p>Kapasitas tamu: <mark class="ph">[konfirmasi pemilik]</mark>.</p></details><details><summary>Berapa harga dan apa isi paketnya?</summary><p>Harga: <mark class="ph">Rp [harga]</mark>. Isi paket: <mark class="ph">[isi paket]</mark>.</p></details><details><summary>Boleh bawa catering atau dekorasi sendiri?</summary><p>Ketentuan catering dan dekorasi: <mark class="ph">[konfirmasi pemilik]</mark>.</p></details><details><summary>Sampai jam berapa acara malam?</summary><p>Venue buka setiap hari 08.00–21.00 WIB. Ketentuan acara malam: <mark class="ph">[konfirmasi pemilik]</mark>.</p></details><details><summary>Bagaimana cara booking dan DP?</summary><p>Mulai dengan mengisi formulir cek tanggal. Alur booking, besaran DP, dan ketentuan pembatalan: <mark class="ph">[konfirmasi pemilik]</mark>.</p></details></div></section>
+<section id="cek" class="alt"><header class="sh"><svg class="gonjong" viewBox="0 0 240 40" aria-hidden="true"><path d="M2 6C30 34 58 34 76 14C90 32 104 30 120 4C136 30 150 32 164 14C182 34 210 34 238 6M50 38H190"/></svg><h2>Cek Tanggal</h2><p>Isi data acara, lalu kirim lewat WhatsApp.</p></header>
+<form id="f"><label>Nama<input name="nama" required autocomplete="name"></label>
+<label>Nomor WhatsApp<input name="wa" type="tel" required pattern="[0-9+ \-]{9,18}" placeholder="08xxxxxxxxxx" autocomplete="tel"></label>
+<label>Jenis acara<select name="jenis" required><option value="">Pilih jenis acara</option><option>Wedding / Resepsi</option><option>Aqiqah</option><option>Pengajian</option><option>Meeting</option><option>Wisuda / Perpisahan</option><option>Ulang Tahun Anak</option><option>Lainnya</option></select></label>
+<label>Tanggal acara<input name="tgl" type="date" required></label>
+<label>Estimasi jumlah tamu<input name="tamu" type="number" min="1" required></label>
+<label class="full">Catatan<textarea name="cat" rows="3"></textarea></label>
+<button class="btn full">Kirim ke WhatsApp</button>
+<div id="out" class="full" hidden><p><mark class="ph">[nomor WhatsApp pengelola]</mark> belum diisi, jadi pesan belum bisa dikirim. Salin pesan di bawah ini.</p><textarea id="msg" rows="9" readonly></textarea></div></form></section>
+</main>
+<footer><h2>Ngalau i Payakumbuh</h2><p>Balai Panjang, Kec. Payakumbuh Selatan, Kota Payakumbuh, Sumatera Barat 26225</p><p>Buka setiap hari 08.00–21.00 WIB</p>
+<p><a href="https://www.instagram.com/ngalau_i/" target="_blank" rel="noopener">Instagram @ngalau_i</a></p><p class="num">WhatsApp: <mark class="ph">[nomor WhatsApp pengelola]</mark></p></footer>
+<a class="float wa" href="#cek">WhatsApp</a><script>
+// ISI DI SINI setelah nomor dipastikan aktif WhatsApp, format 62xxxxxxxxxxx (tanpa + atau 0 di depan)
+const NOMOR_WA = "";
+const $=s=>document.querySelector(s);
+const b=$('#burger'),m=$('#menu');
+b.onclick=()=>b.setAttribute('aria-expanded',m.classList.toggle('open'));
+m.onclick=()=>{m.classList.remove('open');b.setAttribute('aria-expanded',false)};
+const d=new Date();$('[name=tgl]').min=new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+if(NOMOR_WA){const u='https://wa.me/'+NOMOR_WA;
+ document.querySelectorAll('.wa').forEach(a=>{a.href=u;a.target='_blank';a.rel='noopener'});
+ $('.num').innerHTML='<a href="'+u+'" target="_blank" rel="noopener">WhatsApp: +'+NOMOR_WA+'</a>';}
+$('#f').onsubmit=e=>{e.preventDefault();const v=Object.fromEntries(new FormData(e.target));
+ const t=new Date(v.tgl+'T00:00').toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+ const s=`Halo Ngalau i Payakumbuh, saya ingin cek ketersediaan tanggal.\n\nNama: ${v.nama}\nNo. WhatsApp: ${v.wa}\nJenis acara: ${v.jenis}\nTanggal acara: ${t}\nEstimasi tamu: ${v.tamu} orang\nCatatan: ${v.cat||'-'}\n\nTerima kasih.`;
+ if(NOMOR_WA){location.href='https://wa.me/'+NOMOR_WA+'?text='+encodeURIComponent(s)}else{$('#msg').value=s;$('#out').hidden=false}};
+</script></body></html>
